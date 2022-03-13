@@ -7,8 +7,10 @@ api 建立uniqueness  point \
 trie -> radix tree
 
 --- 
-
+```
 漢語拼音 聲調5 -> 去除
 
 有聲調  -> [字母]+ 檢查有沒有數字
        -> 字母+[數字]
+
+```
