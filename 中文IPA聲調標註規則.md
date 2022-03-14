@@ -21,7 +21,7 @@ y		        女	ny3	ny3	n_y3
 ɑʊ	        ɑ	早	tsɑʊ3	tsɑ3ʊ	t_s_ɑ3_ʊ
 aɪ	        a				
 oʊ	        o				
-uaɪ	        a				
+uaɪ(waɪ)	a				
 eɪ	        e				
 uə	        ə	滾	kuən3	kuə3n	k_u_ə3_n
 uɔ	        ɔ				
