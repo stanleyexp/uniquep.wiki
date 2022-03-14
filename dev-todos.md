@@ -20,5 +20,5 @@ trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
 ## done
-after pinyin2 ->  漢語拼音 聲調1 要加上去 \
+after pinyin2 ->  漢語拼音 聲調1 要加上去1 \
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~
