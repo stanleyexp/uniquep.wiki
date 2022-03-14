@@ -14,7 +14,6 @@
 find a uniqueness point (tone)
 有聲調  -> [字母]+ 檢查有沒有數字
        -> 字母+[數字]
-
 ```
 
 ## optimization
