@@ -23,6 +23,6 @@ aɪ	        a
 oʊ	        o				
 uaɪ(waɪ)	a				
 eɪ	        e				
-uə	        ə	滾	kuən3	kuə3n	k_u_ə3_n
+uə(wə)	        ə	滾	kuən3	kuə3n	k_u_ə3_n
 uɔ	        ɔ				
 ```
