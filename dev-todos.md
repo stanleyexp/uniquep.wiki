@@ -1,11 +1,12 @@
 ## todos
 
-- 單元測試 (pytest) \
-- 網站 (django)\
-  - api 查詢uniqueness  point \
-  - api 建立uniqueness  point \
+- 單元測試 (pytest)
+- 網站 (django)
+  - api 查詢uniqueness  point
+  - api 建立uniqueness  point
 
-儲存trie結構 (postgres ltree) \
+- 儲存trie結構 (postgres ltree)
+
 
 --- 
 
@@ -18,6 +19,8 @@ find a uniqueness point (tone)
 
 ## optimization
 
-trie -> radix tree
+trie -> radix tree \
+postgres letter -> elastic search/Neo4j (?
 
 ## done
+~~after pinyin2 ->  漢語拼音 聲調5 去除~~
