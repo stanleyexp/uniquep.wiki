@@ -16,7 +16,7 @@ find a uniqueness point (tone)
        -> 字母+[數字]
 ```
 
-## optimization
+## enhancement
 
 trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
