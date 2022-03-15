@@ -7,12 +7,6 @@
 
 - 儲存trie結構 (postgres ltree)
 
-- find a uniqueness point (tone)
-
-```
-有聲調  -> [字母]+ 檢查有沒有數字
-       -> 字母+[數字]
-```
 
 ## enhancement
 
@@ -21,3 +15,10 @@ postgres letter -> elastic search/Neo4j (?
 
 ## done
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~
+
+~~find a uniqueness point (tone)~~
+
+```
+有聲調  -> [字母]+ 檢查有沒有數字
+       -> 字母+[數字]
+```
