@@ -6,6 +6,8 @@
   - api 建立uniqueness  point
 
 - 儲存trie結構 (postgres ltree)
+  - [CockroachDB](https://www.cockroachlabs.com)
+- 部署到 Vercel 
 
 
 ## enhancement
