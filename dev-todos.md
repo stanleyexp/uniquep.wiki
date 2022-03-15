@@ -3,7 +3,7 @@
 - 單元測試 (pytest)
 - 網站 (django)
   - api 查詢uniqueness  point
-  - api 建立uniqueness  point
+  - api 建立uniqueness  point (上傳 `uniqueness point.csv`)
 
 - 儲存trie結構 (postgres ltree)
   - [CockroachDB](https://www.cockroachlabs.com)
