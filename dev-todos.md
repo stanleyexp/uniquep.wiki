@@ -13,9 +13,13 @@
     - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
   - tree
 
-- 部署到 Vercel 
-
-
+- 部署到 Vercel
+- 流程
+  - 新增 uniqueness  point
+    - uniquep產生csv -> 上傳到網站(後端處理資料並儲存到資料庫)
+  - 查詢 uniqueness  point
+    - 網站查詢 (後端到資料庫撈資料)
+  
 ## enhancement
 
 trie -> radix tree \
