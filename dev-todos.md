@@ -6,7 +6,8 @@
   - api 建立uniqueness  point (上傳 `uniqueness point.csv`)
 
 - 儲存trie結構 (postgres ltree)
-  - [CockroachDB](https://www.cockroachlabs.com)
+  - test locally
+  - [CockroachDB](https://www.cockroachlabs.com) (it has NOT supported `ltree` yet 😞 )
 - 部署到 Vercel 
 
 
