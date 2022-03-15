@@ -19,7 +19,7 @@
   - 新增 uniqueness  point
     - uniquep產生`ipa.csv` -> 上傳到網站(後端處理資料並儲存到資料庫)
   - 查詢 uniqueness  point
-    - 網站查詢 (後端到資料庫撈資料 using Postgres Full-text search)
+    - 網站查詢 (後端到資料庫撈資料 using Postgres Full-text search + 分頁)
   
 ## enhancement
 
