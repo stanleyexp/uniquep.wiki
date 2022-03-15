@@ -7,7 +7,7 @@
 
 - 儲存trie結構 (postgres ltree)
   - test locally
-  - [CockroachDB](https://www.cockroachlabs.com) (it has NOT supported `ltree` yet 😞 )
+  - [CockroachDB Free Tier](https://www.cockroachlabs.com) (it has NOT supported `ltree` yet 😞 )
 - db schema
   - uniqueness point (columns as same as `uniqueness-point-ipa.csv`)
     - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
