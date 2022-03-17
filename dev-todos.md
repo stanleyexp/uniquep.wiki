@@ -1,6 +1,5 @@
 ## todos
 
-- 單元測試 (pytest)
 - 網站 (django)
   - api 查詢uniqueness  point
   - api 建立uniqueness  point (上傳 `uniqueness point.csv`)
@@ -28,6 +27,7 @@ postgres letter -> elastic search/Neo4j (?
 
 ## done
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~
+~~單元測試 (pytest)~~
 
 ~~find a uniqueness point (tone)~~
 
