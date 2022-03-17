@@ -20,6 +20,8 @@
   - 查詢 uniqueness  point
     - 網站查詢 (後端到資料庫撈資料 using Postgres Full-text search + 分頁)
   
+- 英文 單元測試 (pytest)
+
 ## enhancement
 
 trie -> radix tree \
@@ -27,7 +29,7 @@ postgres letter -> elastic search/Neo4j (?
 
 ## done
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~ \
-~~單元測試 (pytest)~~ \
+~~法文 單元測試 (pytest)~~ \
 ~~find a uniqueness point (tone)~~
 
 ```
