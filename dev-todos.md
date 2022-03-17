@@ -26,9 +26,8 @@ trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
 ## done
-~~after pinyin2 ->  漢語拼音 聲調5 去除~~
-~~單元測試 (pytest)~~
-
+~~after pinyin2 ->  漢語拼音 聲調5 去除~~ \
+~~單元測試 (pytest)~~ \
 ~~find a uniqueness point (tone)~~
 
 ```
