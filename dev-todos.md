@@ -4,10 +4,10 @@
 - https://github.com/stanleyexp/uniquep/issues/10
 
 ## enhancement
-
-memory usage of processing `.csv` [ref](https://pythonspeed.com/memory/) \
-trie -> radix tree \
-postgres letter -> elastic search/Neo4j (?
+- uniquep cli
+- memory usage of processing `.csv` [ref](https://pythonspeed.com/memory/)
+- trie -> radix tree
+- postgres letter -> elastic search/Neo4j (?
 
 [elasticsearch-analysis-pinyin](https://github.com/medcl/elasticsearch-analysis-pinyin) \
 [Phonetic_algorithm](https://en.wikipedia.org/wiki/Phonetic_algorithm) \
