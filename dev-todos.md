@@ -27,7 +27,9 @@
 trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
-[elasticsearch-analysis-pinyin](https://github.com/medcl/elasticsearch-analysis-pinyin)
+[elasticsearch-analysis-pinyin](https://github.com/medcl/elasticsearch-analysis-pinyin) \
+[Phonetic_algorithm](https://en.wikipedia.org/wiki/Phonetic_algorithm) \
+[implementing-phonetic-search-with-elasticsearch](https://spinscale.de/posts/2021-06-30-implementing-phonetic-search-with-elasticsearch.html)
 
 ## done
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~ \
