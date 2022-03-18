@@ -1,6 +1,7 @@
 ## todos
 - 英文 單元測試 (pytest)
 - https://github.com/stanleyexp/uniquep/issues/2
+- https://github.com/stanleyexp/uniquep/issues/10
 
 ## enhancement
 
