@@ -3,7 +3,7 @@
 
 ## enhancement
 
-memory usage of processing .csv [ref]() \
+memory usage of processing `.csv` [ref]() \
 trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
