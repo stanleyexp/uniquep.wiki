@@ -1,9 +1,10 @@
 ## todos
-
+- issues
 - 英文 單元測試 (pytest)
 
 ## enhancement
 
+memory usage of processing .csv [ref]() \
 trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
