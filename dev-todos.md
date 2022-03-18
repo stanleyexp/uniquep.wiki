@@ -27,6 +27,8 @@
 trie -> radix tree \
 postgres letter -> elastic search/Neo4j (?
 
+[elasticsearch-analysis-pinyin](https://github.com/medcl/elasticsearch-analysis-pinyin)
+
 ## done
 ~~after pinyin2 ->  漢語拼音 聲調5 去除~~ \
 ~~法文 單元測試 (pytest)~~ \
