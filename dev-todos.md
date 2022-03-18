@@ -7,6 +7,7 @@
 - uniquep cli
 - memory usage of processing `.csv` [ref](https://pythonspeed.com/memory/)
 - trie -> radix tree
+  - https://prefixy.github.io
 - postgres letter -> elastic search/Neo4j (?
 
 [elasticsearch-analysis-pinyin](https://github.com/medcl/elasticsearch-analysis-pinyin) \
