@@ -5,7 +5,8 @@
 
 ## enhancement
 - uniquep cli
-- memory usage of processing `.csv` [ref](https://pythonspeed.com/memory/)
+- memory usage of processing `.csv`
+  - https://pythonspeed.com/memory/
 - trie -> radix tree
   - https://prefixy.github.io
 - postgres letter -> elastic search/Neo4j (?
