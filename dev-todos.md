@@ -1,5 +1,4 @@
 ## todos
-- issues
 - 英文 單元測試 (pytest)
 
 ## enhancement
