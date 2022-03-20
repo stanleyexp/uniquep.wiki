@@ -9,6 +9,14 @@
 ## update dragonmapper
 `poetry update dragonmapper`
 
+## git submodule
+```
+#### sync fork repo
+# git submodule update --remote
+#### cherry pick commit from anthoer repo
+# git fetch [branch URL] [Branch to cherry-pick from] && git cherry-pick [commit ID]
+``` 
+
 ## enhancement
 - uniquep cli
 - memory usage of processing `.csv`
