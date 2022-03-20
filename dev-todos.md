@@ -3,8 +3,11 @@
 - https://github.com/stanleyexp/uniquep/issues/2
 - https://github.com/stanleyexp/uniquep/issues/10
 
-## update dragonmapper
+## install dragonmapper
 `poetry add git+https://github.com/stanleyexp/dragonmapper.git`
+
+## update dragonmapper
+`poetry update dragonmapper`
 
 ## enhancement
 - uniquep cli
