@@ -17,7 +17,8 @@
 
 
 ## enhancement
-- uniquep cli
+- uniquep gui
+- eng_to_ipa 的轉換速度很慢...看情況fork 修正
 - memory usage of processing `.csv`
   - https://pythonspeed.com/memory/
 - trie -> radix tree
